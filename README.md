@@ -1,6 +1,6 @@
 # SubChannel
 
-[![Maven](https://github.com/thomasleplus/SubChannel/workflows/Maven/badge.svg)](https://github.com/thomasleplus/SubChannel/actions?query=workflow:"Maven")
+[![Maven](https://github.com/thomasleplus/SubChannel/actions/workflows/maven.yml/badge.svg?branch=main)](https://github.com/thomasleplus/SubChannel/actions?query=workflow:"Maven"+branch:main)
 
 > [!WARNING]
 > THIS CODE IS EXPERIMENTAL AND WAS WRITTEN AS PART OF A RESEARCH
